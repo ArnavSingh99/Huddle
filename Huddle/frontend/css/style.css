@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(-45deg, #667eea, #764ba2, #4facfe, #43e97b);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🌈 Background Animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 📦 Card Container */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  width: 340px;
+  text-align: center;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.6s ease;
+}
+
+/* ✨ Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+h3 {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* ✏️ Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+/* 🔘 Buttons - Classic */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+button:hover {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+/* 🔘 OPTION BUTTONS - Classic default transparent */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.options button {
+  width: auto;
+  padding: 8px 12px;
+  background: transparent;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.options button:hover {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+/* ✅ Selected - subtle blue tint */
+.selected {
+  background: #e3f2fd !important;
+  color: #1976d2 !important;
+  border-color: #2196f3 !important;
+}
+
+/* 🔗 Links */
+a {
+  display: block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #667eea;
+}
+
+/* 💬 Message */
+#msg {
+  margin-top: 10px;
+  color: green;
+}
+
+/* 📊 Data List */
+#data {
+  margin-top: 15px;
+  text-align: left;
+}
+
+/* 🧠 Custom interest list */
+#list p {
+  background: #f5f5f5;
+  padding: 6px;
+  border-radius: 5px;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* 📱 TOP BAR (Home Page) */
+.topbar {
+  position: fixed;
+  top: 10px;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar input {
+  width: 70%;
+  padding: 8px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.menu {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* 🏠 MAIN FEED */
+.feed {
+  margin-top: 60px;
+  text-align: center;
+}
+
+/* 📌 BOTTOM NAVBAR */
+.navbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background: white;
+  padding: 10px 0;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar button {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #555;
+}
+
+.navbar button:hover {
+  color: #667eea;
+}
+
